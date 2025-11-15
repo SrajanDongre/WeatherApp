@@ -1,7 +1,6 @@
 body{
     margin: 0;
-    background-image: linear-gradient(60deg,rgb(34, 0, 128),rgb(81, 0, 128),rgb(100, 1, 100),rgb(128, 0, 90));
-    /* background-image:linear-gradient(60deg,rgb(6, 248, 87),rgb(3, 252, 177),rgb(3, 223, 252)); */
+    background-image: linear-gradient(rgb(31, 100, 250),rgb(69, 240, 203));
     display: flex;
     align-items: center;
     justify-content: center;
@@ -10,36 +9,58 @@ body{
 }
 
 #weather-container{
-    background: rgba(255,255,255,0.3);
+    background-image: linear-gradient(skyblue,white);
     width: 300px;
     min-height: 300px;
     max-width: 400px;
     padding: 20px;
-    border-radius: 20px;
+    border-radius: 30px;
     border: 2px solid white;
     box-shadow: 0 0 50px white;
     text-align: center;
     backdrop-filter: blur(50px);
 }
 
-h2,label, p{
+.headCont{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 10px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    background-color: rgb(255, 208, 0) ;
+    border-bottom: 2px solid white;
+}
+
+.headCont h2{
     color: white;
+}
+
+#headImg{
+    width: 50px;
+}
+
+h2,label, p{
+    color: rgb(31, 143, 248);
     margin: 8px 0;
 }
 
 input{
     width: 200px;
-    padding: 10px;
+    padding: 6px;
     box-sizing: border-box;
+    color: rgb(76, 155, 245);
+    font-size: large;
+    font-family:'Times New Roman', Times, serif;
     border-radius: 10px;
-    border: 2px solid white;
+    border: 2px solid rgb(0, 162, 255);
     margin-top: 20px;
     margin-right: 10px;
 }
 
 button{
-    background-image: linear-gradient(rgb(92, 0, 128),purple);
-    /* background-image: linear-gradient(270deg,rgb(6, 248, 87),rgb(3, 252, 177)); */
+    background-image: linear-gradient(rgb(54, 196, 252),blue);
     color: white;
     padding: 10px;
     border-radius: 10px;
@@ -53,7 +74,7 @@ button{
 button:hover{
     transform: scale(1.1);
     box-shadow: 0 0 5px white;
-    background-image: linear-gradient(rgb(77, 0, 128),rgb(128, 0, 85));
+    background-image: linear-gradient(blue,rgb(54, 196, 252));
 }
 
 #temp-div p{
